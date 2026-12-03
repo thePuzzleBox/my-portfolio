@@ -59,7 +59,7 @@ const Featured = () => {
               <div className="featured-text">
                 <h4>
                   <a
-                    href="https://alumni.yale.edu/news/peru-close-week-yale-alumni-service-corps"
+                    href="https://filmfreeway.com/LivingInColorDoc"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
