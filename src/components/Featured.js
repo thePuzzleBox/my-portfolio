@@ -70,8 +70,8 @@ const Featured = () => {
                 <h5>Documentary Short</h5>
                 <br />
                 <p>
-                  The film follows two volunteers whose paths cross while working on a community painting project in Peru. A testament to human connection, 
-                  the documentary explores how we develop a deeper understanding of ourselves and our place in the world around us.
+                  This film tells the story of two volunteers whose paths cross while working on a painting project in Peru. A testament to human connection, 
+                  the documentary explores how we reach a deeper understanding of ourselves and our place in the world around us.
                 </p>
               </div>
             </div>
