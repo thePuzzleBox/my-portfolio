@@ -2,7 +2,8 @@ import React from 'react';
 
 import Layout from '../components/Layout';
 import Scroll from '../components/Scroll';
-import Featured from '../components/Featured';
+import Recents from '../components/Recents';
+import Intro from '../components/Intro';
 
 import config from '../../config';
 import Footer from '../components/Footer';
@@ -10,7 +11,6 @@ import Header from '../components/Header';
 import Footnote from '../components/Footnote';
 
 import reel from '../assets/images/landing.mp4';
-
 
 const IndexPage = () => (
   <Layout>
@@ -49,9 +49,10 @@ const IndexPage = () => (
       </div>
     </header>
 
-    <section id="video" className="original-landing-image"></section>
+    <Intro />
 
-    <Featured />
+    <Recents />
+
     <Footnote />
     <Footer />
   </Layout>

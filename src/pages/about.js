@@ -30,7 +30,7 @@ const AboutPage = () => (
               <br/><br/>Drawn to stories that explore something fundamental about the human experience, Jalen captures the lives, cultures, and relationships shaped by the natural world and what they reveal about our place within it.
 
               <br/><br/>His portfolio spans documentary film and photography in expedition environments across land and sea. Based in Los Angeles, Jalen has worked with organizations such as The
-              Nature Conservancy and currently freelances for OceanX. He earned his B.A. from Yale University after starting his education at community college.
+              Nature Conservancy and OceanX. He earned his B.A. from Yale University after starting his education at community college.
 
               <br/><br/>When he’s not in the field, he can usually be found skateboarding, planting trees big and small, or sitting at a piano.
               

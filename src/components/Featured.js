@@ -1,10 +1,18 @@
 import React, { useEffect, useRef, useState } from 'react';
 
-
 import '../assets/sass/_featured.scss';
-import color from '../assets/images/color1.jpg';
 
-const Featured = () => {
+const Featured = ({
+  image,
+  alt,
+  imageLink,
+  titleLink,
+  title,
+  year,
+  type,
+  description,
+  reverse = false,
+}) => {
   const featuredRef = useRef(null);
   const [featuredVisible, setFeaturedVisible] = useState(false);
 
@@ -33,7 +41,9 @@ const Featured = () => {
   return (
     <section
       ref={featuredRef}
-      className={`featured py-5 ${featuredVisible ? 'is-visible' : ''}`}
+      className={`featured py-5 ${featuredVisible ? 'is-visible' : ''} ${
+        reverse ? 'featured-reverse' : ''
+      }`}
     >
       <div className="container-fluid px-0">
         <div className="row no-gutters align-items-center">
@@ -41,13 +51,13 @@ const Featured = () => {
           <div className="col-lg-6 featured-image-column">
             <div className="featured-image-wrapper">
               <a
-                href="https://alumni.yale.edu/news/peru-close-week-yale-alumni-service-corps"
+                href={imageLink}
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <img
-                  src={color}
-                  alt="film poster"
+                  src={image}
+                  alt={alt}
                   className="img-fluid featured-image"
                 />
               </a>
@@ -59,20 +69,17 @@ const Featured = () => {
               <div className="featured-text">
                 <h4>
                   <a
-                    href="https://filmfreeway.com/LivingInColorDoc"
+                    href={titleLink}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <i>Living in Color (2026)</i>
+                    <i>{title} ({year})</i>
                   </a>
                 </h4>
                 <br />
-                <h5>Documentary Short</h5>
+                <h5>{type}</h5>
                 <br />
-                <p>
-                  The film tells the story of two volunteers whose paths cross while working on a painting project in Peru. A portrait of human connection, 
-                  the documentary explores how we reach a deeper understanding of ourselves and our place in the world around us.
-                </p>
+                <p>{description}</p>
               </div>
             </div>
           </div>

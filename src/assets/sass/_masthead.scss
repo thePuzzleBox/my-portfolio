@@ -119,6 +119,7 @@
 }
 
 .original-landing-image {
+  position: relative;
   width: 100%;
   min-height: 35rem;
 
@@ -137,5 +138,61 @@
 
   @media (min-width: 992px) {
     height: 100vh;
+  }
+}
+
+.landing-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+}
+
+.landing-overlay-content {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-overlay-text {
+  max-width: 650px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.landing-overlay-text h2,
+.landing-overlay-text p {
+  color: #ffffff !important;
+}
+
+/* INTRO ANIMATIONS */
+.intro-title {
+  opacity: 0;
+  transform: translateY(25px);
+  animation: introFadeUp 1.2s ease-out 0.5s forwards;
+}
+
+.intro-description {
+  opacity: 0;
+  transform: translateY(25px);
+  animation: introFadeUp 1.2s ease-out 1.8s forwards;
+}
+
+@keyframes introFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE OVERLAY CONTROLS */
+@media (max-width: 767px) {
+  .landing-overlay {
+    padding: 2rem;
   }
 }
