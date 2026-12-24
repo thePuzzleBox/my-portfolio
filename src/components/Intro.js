@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 
 import img from '../assets/images/shots/me/sa.jpg';
-import img1 from '../assets/images/shots/me/plant.jpg';
+import img1 from '../assets/images/shots/me/plants.jpg';
 import img2 from '../assets/images/shots/me/7.jpg';
 import img3 from '../assets/images/shots/me/ne.jpg';
 import img4 from '../assets/images/shots/me/2.jpg';
