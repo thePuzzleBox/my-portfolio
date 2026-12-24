@@ -16,7 +16,7 @@ const projects = [
     title: 'The Last Nomad',
     year: 'In Development',
     type: 'Documentary Feature',
-    description: 'For over a decade, Nancy Johnston has worked with nomadic herders from the Khangai Mountains of Mongolia to help source yak fiber. A story of east and west, the film follows her relationship with the land and its people, offering a look into the world of nomadic pastoralism and the larger fight to save a dying way of life. And she is my aunt.',
+    description: 'For over a decade, Nancy Johnston has worked with nomadic herders from the Khangai Mountains of Mongolia to help source yak fiber. A story of east and west, the film follows her relationship with the land and its people, offering a look into the world of nomadic pastoralism and the larger fight to save a dying way of life. And Nancy Johnston is my aunt.',
     reverse: true,
   },
   {
