@@ -2,7 +2,7 @@ import React from 'react';
 
 import Layout from '../components/Layout';
 import Scroll from '../components/Scroll';
-import Recents from '../components/Recents';
+import Works from '../components/Works';
 import Intro from '../components/Intro';
 
 import config from '../../config';
@@ -51,7 +51,7 @@ const IndexPage = () => (
 
     <Intro />
 
-    <Recents />
+    <Works />
 
     <Footnote />
     <Footer />

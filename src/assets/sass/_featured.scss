@@ -1,3 +1,26 @@
+
+.works-section {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  width: 100%;
+}
+
+.works-title {
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+  margin: 0;
+  padding: 5rem 4rem 3rem;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.works-title.is-visible {
+  animation: aboutFadeUp 0.8s ease-out forwards;
+}
+
 .featured {
   background-color: #1a1a1a;
   color: #ffffff;
@@ -88,11 +111,16 @@
 }
 
 @media (max-width: 991px) {
+  .works-title {
+    padding: 5rem 2rem 2rem;
+  }
+
   .featured-image-wrapper {
     padding: 0 2rem;
   }
 
-  .featured-text-wrapper {
+  .featured-text-wrapper,
+  .featured-reverse .featured-text-wrapper {
     padding: 2rem;
   }
 }

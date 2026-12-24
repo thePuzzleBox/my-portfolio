@@ -2,7 +2,7 @@ footer {
   width: 100%;
   margin: 0;
   padding: 0;
-  background-color: #F1F0EC; // Footer color
+  background-color: #292826;
 }
 
 .footer-layout {
@@ -10,11 +10,10 @@ footer {
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   width: 100%;
-  min-height: 70px; //was 90
+  min-height: 70px;
   padding: 0 20px;
   box-sizing: border-box;
 }
-
 
 .footer-social {
   display: flex;
@@ -42,13 +41,25 @@ footer {
   margin-bottom: 0 !important;
 }
 
+.footer-social a,
+.footer-social svg,
+.footer-social i,
+.footer-social .icon {
+  color: #F1F0EC !important;
+  fill: #F1F0EC !important;
+}
+
+.footer-social a:hover {
+  color: #F1F0EC !important;
+}
+
 .footer-text {
   //font-family: !important;
   justify-self: center;
-  font-size: 0.8rem; //1rem;
+  font-size: 0.8rem;
   line-height: 1;
   text-align: center;
-  color: #3F4A3D; // brown #665F59;
+  color: #F1F0EC;
 }
 
 @media only screen and (max-width: 991px) {
@@ -76,7 +87,7 @@ footer {
   .footer-text {
     width: 100%;
     text-align: center;
-    font-size: 0.75rem; //0.8rem;
+    font-size: 0.75rem;
   }
 }
 
