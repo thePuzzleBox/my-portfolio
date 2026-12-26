@@ -86,12 +86,12 @@ const Intro = () => {
         <div className="landing-overlay-content">
           <div className="landing-overlay-text">
             <h2 className="intro-title">
-              It all started with a dream.
+              It all started with a dream.<br/><br/>
             </h2>
 
             <p className="intro-description">
-              At 21, I left home for South Africa to chase a dream of filming wildlife. What started as a desire to see the natural world became a need to help others
-               connect with and experience it for themselves.
+              At 21, I left home for South Africa to chase a dream of filming wildlife. What started as a desire to see the natural world became a calling to help others
+               connect with it like I did.
               
             </p>
           </div>

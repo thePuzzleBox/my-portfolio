@@ -15,8 +15,8 @@ const projects = [
     //titleLink: '',
     title: 'The Last Nomad',
     year: 'In Development',
-    type: 'Documentary Feature',
-    description: 'For over a decade, Nancy Johnston has worked with nomadic herders from the Khangai Mountains of Mongolia to help source yak fiber. A story of east and west, the film follows her relationship with the land and its people, offering a look into the world of nomadic pastoralism and the larger fight to save a dying way of life. And Nancy Johnston is my aunt.',
+    type: 'Documentary Featurette',
+    description: 'For over a decade, Nancy Johnston has worked with nomadic herders from Mongolia\'s Khangai Mountains to help source yak fiber.  Over the years, she has formed a deep connection with the land, its people, and a life far removed from her own, becoming part of a world few outsiders ever get to know. A story of east and west, this is her journey championing a community, its livelihood, and fighting to preserve a way of life that is increasingly under threat. And Nancy Johnston is my aunt.',
     reverse: true,
   },
   {
@@ -30,7 +30,7 @@ const projects = [
     year: '2026',
     type: 'Documentary Short',
     description:
-      'The film tells the story of two volunteers whose paths cross while working on a painting project in Peru. A portrait of human connection, the documentary explores how we reach a deeper understanding of ourselves and our place in the world around us.',
+      'The film follows two volunteers who find themselves painting a school in a community in Peru. A testament to human connection, the film highlights unexpected ways in which we develop a deeper understanding of ourselves and our place in the world around us.',
     reverse: false,
   },
 
