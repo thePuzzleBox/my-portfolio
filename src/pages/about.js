@@ -36,7 +36,7 @@ const AboutPage = () => (
                 <br /><br />His portfolio spans documentary film and photography in expedition environments across land and sea. Based in Los Angeles, Jalen has worked with organizations such as The Nature Conservancy and OceanX.
                 He earned his B.A. from Yale University after starting his education at community college.
 
-                <br /><br />When he’s not in the field, he can usually be found skateboarding, planting trees big and small, getting people outside, or sitting at a piano.
+                <br /><br />When he’s not in the field, he can usually be found skateboarding, planting trees big and small, or sitting at a piano.
               </p>
             </div>
           </div>
