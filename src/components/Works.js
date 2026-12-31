@@ -30,7 +30,7 @@ const projects = [
     year: '2026',
     type: 'Documentary Short',
     description:
-      'The film follows two volunteers who find themselves painting a school in a community in Peru. A testament to human connection, the film highlights unexpected ways in which we develop a deeper understanding of ourselves and our place in the world around us.',
+      'Two volunteers find themselves painting a school in a community in Peru. A testament to human connection, the film highlights unexpected ways in which we develop a deeper understanding of ourselves and our place in the world around us.',
     reverse: false,
   },
 

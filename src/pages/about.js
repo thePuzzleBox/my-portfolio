@@ -30,10 +30,13 @@ const AboutPage = () => (
               <p className="fg text-black">
                 Jalen is a nomadic documentary filmmaker and conservation storyteller drawn to stories that explore something fundamental about the human experience.
 
-                <br /><br />Having worked in communities around the world, he captures the lives, cultures, and relationships shaped by the natural world and what they
-                 reveal about our place within it. Passionate about people, he aims to use storytelling and outdoor education as means to foster care for nature and each other.
+                <br /><br />Having worked with communities around the world, he captures the lives, cultures, and relationships shaped by the natural world and what
+                 they reveal about our place within it. His work spans documentary film and photography across land and sea. Through storytelling and outdoor education, he hopes to foster
+                  a deeper sense of care for nature and each other. 
+                 
 
-                <br /><br />His work spans documentary film and photography in expedition environments across land and sea. Based in Los Angeles, Jalen has worked with organizations such as The Nature Conservancy and OceanX.
+                <br /><br />
+                Based in Los Angeles, Jalen has worked with organizations such as The Nature Conservancy and OceanX.
                 He earned his B.A. from Yale University after starting his education at community college.
 
                 <br /><br />When he’s not behind his camera, he can usually be found skateboarding, planting trees big and small, or sitting at a piano.
